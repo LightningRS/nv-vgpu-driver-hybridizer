@@ -1,0 +1,20 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python Debugger: main.py",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "main.py",
+            "args": [
+                "--host",
+                "./NVIDIA-Linux-x86_64-580.65.05-vgpu-kvm-custom",
+                "--guest",
+                "./NVIDIA-Linux-x86_64-580.65.06-grid",
+                "--out",
+                "out"
+            ],
+            "console": "integratedTerminal"
+        }
+    ]
+}

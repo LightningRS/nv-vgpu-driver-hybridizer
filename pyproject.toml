@@ -1,0 +1,10 @@
+[project]
+name = "nv-vgpu-driver-hybridizer"
+version = "0.1.0"
+description = "Hybridize NVIDIA vGPU KVM and Grid drivers to retain the Host's CUDA capability"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.12"
+dependencies = [
+    "loguru>=0.7.3",
+]

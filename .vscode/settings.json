@@ -1,0 +1,41 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:venv",
+    "python-envs.defaultPackageManager": "ms-python.python:pip",
+    "python-envs.pythonProjects": [],
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+        "source.organizeImports.ruff": "explicit"
+    },
+    "cSpell.ignorePaths": [
+        "package-lock.json",
+        "node_modules",
+        "vscode-extension",
+        ".git/{info,lfs,logs,refs,objects}/**",
+        ".git/{index,*refs,*HEAD}",
+        ".vscode",
+        ".vscode-insiders",
+        ".gitignore",
+        "ruff.toml"
+    ],
+    "cSpell.words": [
+        "CUDA",
+        "Disp",
+        "displaymodeselector",
+        "gpumode",
+        "kbuild",
+        "libnvidia",
+        "libspdm",
+        "listgpumodes",
+        "logd",
+        "loguru",
+        "persistenced",
+        "sandboxutils",
+        "sriov",
+        "sysv",
+        "Uncorr",
+        "vfio",
+        "vgpu",
+        "vgpud",
+        "vgxcfg"
+    ]
+}
